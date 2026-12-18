@@ -1,0 +1,17 @@
+{
+  "name": "uxd-empty-loading-error-states",
+  "displayName": "Designing Helpful Empty, Skeleton Loading, and Recoverable Error States (Thiết kế trạng thái Empty, Skeleton Loading và lỗi có thể khôi phục)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/uxd-empty-loading-error-states",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Helpful Empty, Skeleton Loading, and Recoverable Error States | Thiết kế trạng thái Empty, Skeleton Loading và lỗi có thể khôi phục - Đặc tả đầy đủ máy trạng thái UI cho màn",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply uxd-empty-loading-error-states (Thiết kế trạng thái Empty, Skeleton Loading và lỗi có thể khôi phục) to my current task",
+    "Validate inputs and checklist for uxd-empty-loading-error-states"
+  ]
+}
